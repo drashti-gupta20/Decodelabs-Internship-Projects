@@ -66,4 +66,4 @@ Open `knn-classify.ipynb` to:
 3. Compare results and select the best-performing model.
 4. Check saved plots and models in their respective folders.
 
-https://colab.research.google.com/drive/1tUq2c6FeSo_0hPtRMr2XqvT6RnsoBwGF?usp=sharing
+link: https://colab.research.google.com/drive/1tUq2c6FeSo_0hPtRMr2XqvT6RnsoBwGF?usp=sharing
