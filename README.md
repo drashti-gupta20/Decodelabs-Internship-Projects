@@ -65,3 +65,5 @@ Open `knn-classify.ipynb` to:
 2. Open and run `knn-classify.ipynb` to train, evaluate, and cross-validate KNN models.
 3. Compare results and select the best-performing model.
 4. Check saved plots and models in their respective folders.
+
+https://colab.research.google.com/drive/1tUq2c6FeSo_0hPtRMr2XqvT6RnsoBwGF?usp=sharing
